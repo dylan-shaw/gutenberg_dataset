@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Check",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "check"
+        },
+        {
+            "name": "Tokenize",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "tokenize"
+        },
+        {
+            "name": "Process",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "process"
+        },
+        {
+            "name": "Download",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "download"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+requests
+tqdm
+toke @ git+https://github.com/dylan-shaw/toke@main
+numpy
