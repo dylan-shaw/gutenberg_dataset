@@ -2,16 +2,16 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Check",
+            "name": "Download",
             "type": "debugpy",
             "request": "launch",
-            "module": "check"
+            "module": "download"
         },
         {
-            "name": "Tokenize",
+            "name": "Filter Books",
             "type": "debugpy",
             "request": "launch",
-            "module": "tokenize"
+            "module": "filter_books"
         },
         {
             "name": "Process",
@@ -20,10 +20,16 @@
             "module": "process"
         },
         {
-            "name": "Download",
+            "name": "Tokenize",
             "type": "debugpy",
             "request": "launch",
-            "module": "download"
+            "module": "tokenize"
+        },
+        {
+            "name": "Check",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "check"
         }
     ]
 }
